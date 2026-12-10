@@ -10,11 +10,11 @@
 <body>
     <header>
         <nav>
-            <li>home</li>
+            <li id="regular">home</li>
             <li>about</li>
-            <li>skills</li>
-            <li>project</li>
-            <li>contact</li>
+            <li class="important">skills</li>
+            <li class="inportant">project</li>
+            <li class="important">contact</li>
         </nav>
     </header>
     <main>
@@ -35,6 +35,25 @@
         for (const li of allLinks) {
             console.log(li.innerText);
         };
+
+        const regular = document.getElementById('regular');
+        regular.innerText = 'experience';
+        console.log(regular.innerText);
+
+        // return null
+        const returnNull = document.getElementById('fao-id');
+        console.log(returnNull);
+
+        const importants = document.getElementsByClassName('important');
+        for (const important of importants){
+            console.log(important.innerText);
+        }
+
+        // return empty array
+        const faoClassNmae = document.getElementsByClassName('fao-class');
+        console.log(faoClassNmae);
+
+
     </script>
     <script src="./script.js"></script>
 </body>
