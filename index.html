@@ -1,22 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DOM</title>
 </head>
+
 <body>
     <header>
-        BANNER.
+        <nav>
+            <li>home</li>
+            <li>about</li>
+            <li>skills</li>
+            <li>project</li>
+            <li>contact</li>
+        </nav>
     </header>
     <main>
-        I AM MAIN
+        <h1>hello guys</h1>
+        <h1>wellcome</h1>
+        <h1>to my webpage!</h1>
+        <h1>I AM MAIN.</h1>
     </main>
 
     <script>
-        console.log('I am from inner script!');
-        
+        // console.log('I am from inner script!');
+        const allHeadings = document.getElementsByTagName('h1');
+        for (const h1 of allHeadings) {
+            console.log(h1.innerText);
+        };
+
+        const allLinks = document.getElementsByTagName('li');
+        for (const li of allLinks) {
+            console.log(li.innerText);
+        };
     </script>
     <script src="./script.js"></script>
 </body>
+
 </html>
