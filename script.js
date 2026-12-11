@@ -1,5 +1,4 @@
 // console.log('I am from outer!');
-
 const main = document.getElementById('main');
 main.innerText = 'I AM MAIN FOREVER.';
 
@@ -65,6 +64,38 @@ const newChild = document.createElement('li');
 newChild.innerText = 'new ranna recipe';
 const ranna = document.getElementById('ranna');
 ranna.appendChild(newChild);
+
+const container = document.getElementById('main-container');
+console.log(container);
+
+const ulSection = document.createElement('section');
+container.appendChild(ulSection);
+
+const ul = document.createElement('ul');
+ulSection.appendChild(ul);
+
+const li1 = document.createElement('li');
+li1.innerText = 'Shundorbon';
+ul.appendChild(li1);
+
+const li2 = document.createElement('li');
+li2.innerText = 'Bandorbon';
+ul.appendChild(li2);
+
+const li3 = document.createElement('li');
+li3.innerText = 'Katabon';
+ul.appendChild(li3);
+
+const nextSection = document.createElement('section');
+nextSection.innerHTML = `
+<ul>
+<li>lalalalala</li>
+<li>kukurukkuuu</li>
+<li>woaooooawaowaooooo</li>
+</ul>
+`;
+container.appendChild(nextSection);
+
 
 
 

@@ -45,7 +45,7 @@
             <li class="important">contact</li>
         </nav>
     </header>
-    <main>
+    <main id="main-container">
         <h1>hello guys</h1>
         <h1>wellcome</h1>
         <h1 id="heading">to my <span class="web">webpage</span>!</h1>
@@ -71,13 +71,19 @@
                 <li>Torkari</li>
             </ul>
         </section>
-           <section>
+        <section>
             <ul>
                 <li>shirt</li>
                 <li>Pant</li>
                 <li>T-shirt</li>
                 <li>Shoe</li>
             </ul>
+        </section>
+
+        <section>
+            <button onclick="console.log(1)">Click Me</button>
+            <button onclick="console.log(2)">Click Me 2</button>
+            <button onclick="console.log('i am clicked1')">Click Me 3</button>
         </section>
     </main>
 
@@ -118,7 +124,9 @@
         const onlyFirstSpan = document.querySelector('#our-span span');
         console.log(onlyFirstSpan.innerText)
     </script>
+
     <script src="./script.js"></script>
+    <script src="./events.js"></script>
 </body>
 
 </html>
