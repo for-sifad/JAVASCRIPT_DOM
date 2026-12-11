@@ -28,3 +28,41 @@ console.log(mainSpan);
 mainSpan.style.color = 'purple';
 mainSpan.classList.toggle('web');
 
+const player = document.getElementsByClassName('players-card');
+
+player[0].innerHTML = '<section> <ul> <li>Ronaldo</li> </ul> </section>';
+console.log(player[0]);
+
+const sections = document.querySelectorAll('section');
+console.log(sections);
+
+/*
+// inline 
+ for (const section of sections){
+    console.log(section);
+
+    section.style.backgroundColor = 'brown';
+    section.style.color= 'white';
+    section.style.padding= '10px';
+    section.style.borderRadius = '10px';
+    section.style.marginBottom= '10px';
+};
+*/
+
+// Dynamic
+for (const section of sections) {
+    section.classList.add('section-card')
+};
+
+
+
+
+
+
+
+
+
+
+
+
+
