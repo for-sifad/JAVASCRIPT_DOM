@@ -54,9 +54,17 @@ for (const section of sections) {
     section.classList.add('section-card')
 };
 
+console.log(player[0].childNodes[0]);
+console.log(player[0].childNodes[0].childNodes);
+console.log(player[0].childNodes[0].childNodes[0].parentNode);
+console.log(player[0].childNodes[0].childNodes[0].parentNode.parentNode);
+console.log(player[0].childNodes[0].childNodes[0].parentNode.parentNode.parentNode);
+console.log(player[0].childNodes[0].childNodes[0].parentNode.parentNode.parentNode.parentNode);
 
-
-
+const newChild = document.createElement('li');
+newChild.innerText = 'new ranna recipe';
+const ranna = document.getElementById('ranna');
+ranna.appendChild(newChild);
 
 
 
