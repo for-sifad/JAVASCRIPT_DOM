@@ -5,6 +5,26 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DOM</title>
+
+    <style>
+        .brown {
+            color: brown;
+        }
+
+        .weight {
+            font-weight: 100;
+        }
+
+        .small {
+            font-size: large;
+        }
+
+        .web {
+            background-color: yellow;
+            font-size: 30px;
+        }
+    </style>
+
 </head>
 
 <body>
@@ -20,8 +40,12 @@
     <main>
         <h1>hello guys</h1>
         <h1>wellcome</h1>
-        <h1>to my webpage!</h1>
-        <h1>I AM MAIN.</h1>
+        <h1 id="heading">to my <span class="web">webpage</span>!</h1>
+        <h1 id="main">I AM MAIN.</h1>
+
+        <p id="our-span">Lorem ipsum, dolor <span>sit amet</span> consectetur <span>adipisicing</span> elit. Neque,
+            <span>aliquam!</span>
+        </p>
     </main>
 
     <script>
@@ -45,7 +69,7 @@
         console.log(returnNull);
 
         const importants = document.getElementsByClassName('important');
-        for (const important of importants){
+        for (const important of importants) {
             console.log(important.innerText);
         }
 
@@ -53,7 +77,13 @@
         const faoClassNmae = document.getElementsByClassName('fao-class');
         console.log(faoClassNmae);
 
+        const allSapn = document.querySelectorAll('#our-span span');
+        for (const span of allSapn) {
+            console.log(span.innerText);
+        };
 
+        const onlyFirstSpan = document.querySelector('#our-span span');
+        console.log(onlyFirstSpan.innerText)
     </script>
     <script src="./script.js"></script>
 </body>
