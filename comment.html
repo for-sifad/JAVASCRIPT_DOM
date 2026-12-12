@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .comment {
+            background-color: brown;
+            color: white;
+            padding: 30px;
+            margin: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="comments-container">
+        <p class="comment">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem ea maiores nesciunt eveniet
+            itaque! Esse,
+            repellat. Dolores veniam necessitatibus similique quia dolore, perferendis minus, deleniti laborum rem,
+            excepturi voluptatibus! Maxime!</p>
+        <p class="comment">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem ea maiores nesciunt eveniet
+            itaque! Esse,
+            repellat. Dolores veniam necessitatibus similique quia dolore, perferendis minus, deleniti laborum rem,
+            excepturi voluptatibus! Maxime!</p>
+        <p class="comment">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem ea maiores nesciunt eveniet
+            itaque! Esse,
+            repellat. Dolores veniam necessitatibus similique quia dolore, perferendis minus, deleniti laborum rem,
+            excepturi voluptatibus! Maxime!</p>
+    </div>
+
+    <br />
+
+    <textarea name="" id="textarea" cols="60" rows="10"></textarea>
+    <br />
+    <button id="btn">post</button>
+
+
+    <script>
+        document.getElementById('btn')
+            .addEventListener('click', function () {
+                const textarea = document.getElementById('textarea');
+
+                const newComment = document.createElement('p');
+                newComment.classList.add('comment');
+                newComment.innerText = textarea.value;
+
+                const parent = document.getElementById('comments-container');
+                parent.appendChild(newComment);
+
+                textarea.value = '';
+            });
+    </script>
+</body>
+
+</html>
