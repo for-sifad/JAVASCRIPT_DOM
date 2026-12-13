@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bubble</title>
+
+    <style>
+        body {
+            background-color: brown;
+            border: 5px solid white;
+            padding: 34px;
+        }
+
+        main {
+            background-color: white;
+            border: 5px solid white;
+            padding: 30px;
+        }
+
+        ol {
+            background-color: brown;
+            border: 5px solid white;
+            padding: 20px;
+        }
+
+        li {
+            background-color: white;
+            border: 5px solid brown;
+            padding: 4px;
+        }
+    </style>
+</head>
+
+<body id="body">
+    <h1>body</h1>
+    <main id="main">
+        <h1>main</h1>
+        <ol id="ol">
+            <h1>ordered list</h1>
+            <li>Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+                at animi! Ea, repudiandae?</li>
+            <li>Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+                at animi! Ea, repudiandae?</li>
+            <li id="list-item-3">Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+                at animi! Ea, repudiandae?</li>
+            <li>Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+                at animi! Ea, repudiandae?</li>
+            <li>Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+                at animi! Ea, repudiandae?</li>
+        </ol>
+    </main>
+
+    <script>
+        document.getElementById('list-item-3')
+            .addEventListener('click', function (events) {
+                console.log('4 -> list item 3!');
+                events.stopPropagation();
+                // events.stopImmediatePropagation();
+            });
+        document.getElementById('list-item-3')
+            .addEventListener('click', function (events) {
+                console.log('4 -> list item 3 second!');
+            });
+        document.getElementById('list-item-3')
+            .addEventListener('click', function (events) {
+                console.log('4 -> list item 3 third!');
+            });
+
+        document.getElementById('ol')
+            .addEventListener('click', function () {
+                console.log('3 -> clicked ordered list!');
+            });
+
+        document.getElementById('main')
+            .addEventListener('click', function () {
+                console.log('2 -> clicked main!');
+            });
+
+        document.getElementById('body')
+            .addEventListener('click', function () {
+                console.log('1 -> clicked body!');
+            });
+    </script>
+</body>
+
+</html>
